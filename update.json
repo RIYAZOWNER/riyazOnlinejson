@@ -1,6 +1,6 @@
 {
-  "currentVersion": "1.4.0-beta",
-  "oldVersion": "1.3.0-beta",
+  "currentVersion": "1.5.0-beta",
+  "oldVersion": "1.4.0-beta",
   "apkUrl": "https://github.com/RIYAZOWNER/riyazOnlinejson/releases/download/Riyaz/com.Zervex.loader-release-20261225111340.apk",
   "changelog": "• [UPDATED] ZERVEX v1.4.0-beta — Smoothness + Auto Feedback Fix:\n• ESP blink/hide/flicker fix: dedicated socket thread, last-good frame hold, 4-buffer ring with 2 UI frame pacing, 65% render scale + GPU upscale (HWUI).\n• ESP lag/smoothness: overlay draw thread priority fixed, absolute 30 ms GameReader pacing, staggered GName cache validation, batched feedback reads, JNI string cache, batched drawLines, player/item const refs.\n• Auto Feedback: ab har kill par Telegram photo + HTML caption (masked UID, time, kills, rank), sendPhoto fail par sendMessage fallback; config source/JNI se, koi Settings toggle ya Accessibility/Screenshot service nahi.\n• Guest capture hitch fix: EGL swap-boundary capture, fast Z_BEST_SPEED PNG encode, reusable encode/pixel buffers, lowered capture thread priority.\n• Stability: ESP socket short/desync frame par clean reconnect, reader/aimbot/ESP offsets preserved.\n• Legacy features preserved: Hide Recording (hiddenapibypass 4.3), ESP/aimbot, logo/expiry placement, R8 protection.\n• Updated UPDATED NOW."
 }
